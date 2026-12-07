@@ -2,7 +2,7 @@
 
 Platform web resmi komunitas **Pemuda (Youth) GKSBS GPJ** yang dirancang sebagai pusat informasi digital, publikasi agenda pelayanan, profil komunitas, dan dokumentasi kegiatan kepemudaan gereja. Website ini dikembangkan menggunakan arsitektur **Next.js (TypeScript)** yang modern, responsif, dan terintegrasi dengan layanan API serta *deployment* otomatis.
 
-🌐 **Live Demo:** [youth-gksbs-gpj.vercel.app](https://youth-gksbs-gpj.vercel.app)
+🌐 link website: youthgksbsgpj.web.id
 
 ## 🏗️ Arsitektur & Stack Teknologi
 * **Frontend Framework:** Next.js (App Router) & React dengan TypeScript (`next.config.ts`, `tsconfig.json`)
