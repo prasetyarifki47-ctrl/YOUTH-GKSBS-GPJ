@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ⛪ Website Resmi Pemuda GKSBS GPJ (`YOUTH-GKSBS-GPJ`)
 
-## Getting Started
+Platform web resmi komunitas **Pemuda (Youth) GKSBS GPJ** yang dirancang sebagai pusat informasi digital, publikasi agenda pelayanan, profil komunitas, dan dokumentasi kegiatan kepemudaan gereja. Website ini dikembangkan menggunakan arsitektur **Next.js (TypeScript)** yang modern, responsif, dan terintegrasi dengan layanan API serta *deployment* otomatis.
 
-First, run the development server:
+🌐 **Live Demo:** [youth-gksbs-gpj.vercel.app](https://youth-gksbs-gpj.vercel.app)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🏗️ Arsitektur & Stack Teknologi
+* **Frontend Framework:** Next.js (App Router) & React dengan TypeScript (`next.config.ts`, `tsconfig.json`)
+* **Styling & UI:** Tailwind CSS & PostCSS (`postcss.config.mjs`) dengan komponen modular (`components/`)
+* **Backend & Database:** REST API (`api/`) & Prisma ORM (`prisma/`, `prisma.config.ts`)
+* **Deployment & Hosting:** Vercel Production (`youth-gksbs-gpj.vercel.app`) & dukungan Static Export / PHP API integration
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Fitur & Kemampuan Utama
+* **Profil & Informasi Komunitas:** Menyajikan identitas, visi-misi, dan informasi pelayanan Pemuda GKSBS GPJ secara terstruktur dan mudah diakses.
+* **Agenda & Informasi Kegiatan:** Publikasi jadwal ibadah pemuda, persekutuan, dan program kerja terbaru.
+* **Antarmuka Responsif & Modern:** Tampilan yang dioptimalkan untuk berbagai ukuran layar (*mobile-first* & desktop) dengan performa muat halaman yang cepat.
+* **Arsitektur Modular:** Pemisahan logika halaman (`app/`), komponen antarmuka (`components/`), pustaka utilitas (`lib/`), dan skema data (`prisma/`).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📂 Struktur Direktori Proyek
+```text
+YOUTH-GKSBS-GPJ/
+├── app/                # Halaman utama & routing aplikasi (Next.js App Router)
+├── api/                # Endpoint layanan backend & integrasi API
+├── components/         # Komponen UI modular yang dapat digunakan kembali
+├── lib/                # Utilitas, konfigurasi klien, dan helper fungsi
+├── prisma/             # Skema dan konfigurasi manajemen database (Prisma)
+├── public/             # Aset statis (gambar, ikon, dan media publik)
+├── next.config.ts      # Konfigurasi framework Next.js
+├── prisma.config.ts    # Konfigurasi Prisma ORM
+└── package.json        # Daftar dependensi dan skrip build proyek
