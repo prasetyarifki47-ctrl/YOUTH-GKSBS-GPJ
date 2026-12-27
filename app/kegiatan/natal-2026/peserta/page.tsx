@@ -24,6 +24,7 @@ export default function PesertaNatalPage() {
   const [selectedChurchFilter, setSelectedChurchFilter] = useState('');
   const [statusFilter, setStatusFilter] = useState<'all' | 'attended' | 'not_attended'>('all');
   const [updatingId, setUpdatingId] = useState<number | null>(null);
+  const [exportSuccessMsg, setExportSuccessMsg] = useState('');
 
   const [currentPage, setCurrentPage] = useState(1);
 
@@ -145,6 +146,46 @@ export default function PesertaNatalPage() {
     setCurrentPage(1);
   }, [searchQuery, selectedChurchFilter, statusFilter]);
 
+  // FUNGSI EXPORT NAMA (DIKUNCI HANYA UNTUK PESERTA YANG SUDAH HADIR)
+  const handleExportNames = async () => {
+    const attendedParticipants = participants.filter(
+      (p) => Number(p.statusAttended) === 1
+    );
+
+    if (attendedParticipants.length === 0) {
+      alert('Belum ada peserta yang berstatus Sudah Hadir untuk di-export.');
+      return;
+    }
+
+    // Ambil daftar nama yang sudah hadir saja (satu nama per baris)
+    const namesText = attendedParticipants
+      .map((p) => p.fullName.trim())
+      .filter(Boolean)
+      .join('\n');
+
+    // 1. Copy otomatis ke clipboard
+    try {
+      await navigator.clipboard.writeText(namesText);
+    } catch (_) {}
+
+    // 2. Download file .txt otomatis
+    const blob = new Blob([namesText], { type: 'text/plain;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+
+    link.href = url;
+    link.download = `Daftar-Nama-Doorprize-Hadir-Natal2026.txt`;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    URL.revokeObjectURL(url);
+
+    setExportSuccessMsg(
+      `✅ ${attendedParticipants.length} nama peserta HADIR berhasil di-export & disalin ke clipboard!`
+    );
+    setTimeout(() => setExportSuccessMsg(''), 4000);
+  };
+
   const totalPages = Math.ceil(filteredParticipants.length / ITEMS_PER_PAGE) || 1;
   const paginatedData = useMemo(() => {
     const start = (currentPage - 1) * ITEMS_PER_PAGE;
@@ -196,7 +237,7 @@ export default function PesertaNatalPage() {
       
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-2.5">
             <h1 className="font-heading text-xl md:text-2xl font-bold text-[#2a2421]">
               Data Peserta Natal 2026
             </h1>
@@ -211,8 +252,18 @@ export default function PesertaNatalPage() {
               <span className={`text-sm ${loading ? 'animate-spin' : ''}`}>🔄</span>
               {loading ? 'Memuat...' : 'Refresh'}
             </button>
+
+            {/* TOMBOL EXPORT NAMA UNTUK DOORPRIZE (KHUSUS HADIR) */}
+            <button
+              onClick={handleExportNames}
+              disabled={loading || stats.attended === 0}
+              title="Export daftar nama peserta yang SUDAH HADIR untuk Spin Wheel Doorprize"
+              className="inline-flex items-center gap-1.5 px-3 py-1 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg text-xs font-bold shadow-sm transition active:scale-95 disabled:opacity-50"
+            >
+              <span>🎡</span> Export Nama Hadir ({stats.attended})
+            </button>
           </div>
-          <p className="text-xs text-[#3b3028]/60 mt-0.5">
+          <p className="text-xs text-[#3b3028]/60 mt-1">
             Monitoring pendaftaran dan kehadiran peserta secara real-time.
           </p>
         </div>
@@ -234,6 +285,16 @@ export default function PesertaNatalPage() {
           </div>
         </div>
       </div>
+
+      {/* NOTIFIKASI BERHASIL EXPORT */}
+      {exportSuccessMsg && (
+        <div className="p-3 bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-xl text-xs font-bold flex items-center justify-between">
+          <span>{exportSuccessMsg}</span>
+          <span className="text-[11px] font-normal text-emerald-700">
+            Siap langsung Paste (Ctrl+V) di Spin Wheel!
+          </span>
+        </div>
+      )}
 
       <div className="bg-white/80 backdrop-blur-md rounded-2xl p-3 sm:p-4 border border-slate-200/80 shadow-sm space-y-3">
         <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3">

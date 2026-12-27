@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -55,6 +54,36 @@ const dokumentasi = [
       {
         src: "/images/2f.jpg",
         alt: "Dokumentasi Makrab Pemuda 5",
+      },
+    ],
+  },
+  {
+    id: 3,
+    description:
+      "Perayaan Natal bersama pemuda se-Klasis Pugung Raharjo sebagai momen merayakan kasih Kristus dan mempererat kebersamaan antar gereja.",
+    label: "Natal Pemuda GKSBS Klasis Pugung Raharjo 20 Desember 2026",
+    driveLink:
+      "https://drive.google.com/drive/folders/13ytAtVefHn9vJuBVVSZ7mThRtWh3BhNM",
+    images: [
+      {
+        src: "/images/3a.jpeg",
+        alt: "Dokumentasi Natal Pemuda Klasis Pugung Raharjo 1",
+      },
+      {
+        src: "/images/3b.jpg",
+        alt: "Dokumentasi Natal Pemuda Klasis Pugung Raharjo 2",
+      },
+      {
+        src: "/images/3c.jpg",
+        alt: "Dokumentasi Natal Pemuda Klasis Pugung Raharjo 3",
+      },
+      {
+        src: "/images/3d.jpg",
+        alt: "Dokumentasi Natal Pemuda Klasis Pugung Raharjo 4",
+      },
+      {
+        src: "/images/3e.jpg",
+        alt: "Dokumentasi Natal Pemuda Klasis Pugung Raharjo 5",
       },
     ],
   },

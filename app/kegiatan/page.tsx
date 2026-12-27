@@ -48,7 +48,7 @@ export default function KegiatanPage() {
                 </div>
 
                 <h2 className="font-heading text-4xl leading-tight sm:text-5xl">
-                  Kegiatan yang akan datang.
+                  Kegiatan kami.
                 </h2>
               </div>
             </div>
@@ -106,25 +106,34 @@ export default function KegiatanPage() {
               </article>
             </ScrollReveal>
 
-            {/* CARD 2 — NATAL PEMUDA GABUNGAN */}
+            {/* CARD 2 — NATAL PEMUDA GABUNGAN (SELESAI) */}
             <ScrollReveal delay={150}>
               <article className="group flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-[#DED7CE] bg-white shadow-sm transition-all duration-500 hover:-translate-y-1 hover:shadow-xl">
                 <div className="relative aspect-[16/9] overflow-hidden bg-[#E6DED3]">
                   <Image
                     src="/images/natal-gabungan-2026.png"
-                    alt="Pendaftaran Peserta Natal Pemuda/i Klasis Pugung Raharjo 2026"
+                    alt="Natal Pemuda/i Klasis Pugung Raharjo 2026"
                     fill
                     className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                   />
+                  {/* Badge Status Selesai */}
+                  <span className="absolute left-4 top-4 rounded-full bg-[#4A3426]/90 px-3.5 py-1 text-xs font-medium tracking-wide text-[#F7F3EC] backdrop-blur-sm">
+                    Telah Selesai
+                  </span>
                 </div>
 
                 <div className="flex flex-1 flex-col p-7 sm:p-8">
-                  <p className="text-xs font-medium uppercase tracking-[0.2em] text-[#8B7355]">
-                    Agenda Natal 2026
-                  </p>
+                  <div className="flex items-center justify-between gap-2">
+                    <p className="text-xs font-medium uppercase tracking-[0.2em] text-[#8B7355]">
+                      Agenda Natal 2026
+                    </p>
+                    <span className="rounded-full bg-[#EFE9E0] px-2.5 py-0.5 text-[11px] font-medium text-[#6F503B]">
+                      Selesai
+                    </span>
+                  </div>
 
                   <h3 className="mt-3 font-heading text-3xl leading-tight sm:text-4xl">
-                    Pendaftaran Peserta Natal Pemuda/i Klasis Pugung Raharjo 2026
+                    Natal Pemuda/i Klasis Pugung Raharjo 2026
                   </h3>
 
                   <p className="mt-4 text-justify text-sm leading-7 text-[#6F6860] sm:text-base">
@@ -145,12 +154,12 @@ export default function KegiatanPage() {
                     </div>
                   </div>
 
-                  {/* LINK KE HALAMAN FORM PENDAFTARAN (TANPA TRAILING SLASH) */}
+                  {/* LINK KE HALAMAN DOKUMENTASI */}
                   <Link
-                    href="/kegiatan/natal-2026"
+                    href="/dokumentasi"
                     className="mt-8 inline-flex w-full items-center justify-center rounded-lg border border-[#BFA98D] px-5 py-3.5 text-sm font-medium text-[#6F503B] transition-all duration-300 hover:border-[#8B7355] hover:bg-[#F7F3EC]"
                   >
-                    Lihat Detail dan Daftar 🎉
+                    Lihat Dokumentasi →
                   </Link>
                 </div>
               </article>

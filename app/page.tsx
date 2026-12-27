@@ -58,7 +58,7 @@ export default function HomePage() {
               <div className="mt-9 flex flex-col gap-3 sm:flex-row animate-hero-buttons">
 
                 <Link
-                  href="/tentang"
+                  href="/profil"
                   className="inline-flex items-center justify-center rounded-lg bg-[#4A3426] px-6 py-3.5 text-sm font-medium text-white shadow-sm transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-[#654734] hover:shadow-md"
                 >
                   Pelajari Lebih Lanjut
@@ -100,7 +100,7 @@ export default function HomePage() {
 
 
       {/* =====================================================
-          SEKILAS TENTANG KAMI
+          SEKILAS profil KAMI
       ====================================================== */}
       <section className="bg-white px-6 py-24 sm:px-10 lg:px-12 xl:px-16">
         <div className="mx-auto max-w-[1560px]">
@@ -117,7 +117,7 @@ export default function HomePage() {
                   <div className="h-px w-10 bg-[#BFA98D]" />
 
                   <p className="text-sm font-medium uppercase tracking-[0.3em] text-[#8B7355]">
-                    Tentang Kami
+                    profil Kami
                   </p>
 
                 </div>
@@ -155,7 +155,7 @@ export default function HomePage() {
 
 
                 <Link
-                  href="/tentang"
+                  href="/profil"
                   className="group mt-8 inline-flex items-center gap-3 text-sm font-medium text-[#6F503B] transition-colors duration-300 hover:text-[#8B7355]"
                 >
                   Kenali kami lebih dekat

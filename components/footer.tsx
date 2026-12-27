@@ -76,10 +76,10 @@ export default function Footer() {
               </Link>
 
               <Link
-                href="/tentang"
+                href="/profil"
                 className="transition duration-300 hover:text-white"
               >
-                Tentang Kami
+                profil Kami
               </Link>
 
               <Link

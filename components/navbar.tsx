@@ -12,7 +12,7 @@ export default function Navbar() {
 
   const navItems = [
     { name: "Beranda", href: "/" },
-    { name: "Profil", href: "/tentang" },
+    { name: "Profil", href: "/profil" },
     { name: "Kegiatan", href: "/kegiatan" },
     { name: "Dokumentasi", href: "/dokumentasi" },
     { name: "Kontak", href: "/kontak" },

@@ -2,12 +2,12 @@
 
 import ScrollReveal from "@/components/scroll-reveal";
 
-export default function TentangPage() {
+export default function profilPage() {
   return (
     <main className="min-h-screen bg-white text-[#2E2A26]">
 
       {/* =====================================================
-          TENTANG KAMI
+          profil KAMI
       ====================================================== */}
       <section className="px-6 pb-24 pt-36 sm:px-10 lg:px-16">
         <div className="mx-auto max-w-[1560px]">
@@ -24,7 +24,7 @@ export default function TentangPage() {
               </div>
 
               <h1 className="font-heading text-5xl leading-[1.05] sm:text-6xl lg:text-7xl">
-                Tentang Kami
+                profil Kami
               </h1>
 
               <p className="mt-7 max-w-3xl text-justify text-base leading-8 text-[#6F6860] sm:text-lg">
