@@ -20,14 +20,12 @@ export default function KegiatanPage() {
               <h1 className="font-heading text-5xl leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
                 Gathered
                 <br />
-                <span className="italic text-[#8B7355]">
-                  to grow.
-                </span>
+                <span className="italic text-[#8B7355]">to grow.</span>
               </h1>
 
               <p className="mt-7 max-w-2xl text-justify text-base leading-8 text-[#6F6860] sm:text-lg">
-                Ruang bagi pemuda-pemudi untuk bersekutu, bertumbuh dalam
-                iman, dan melayani bersama.
+                Ruang bagi pemuda-pemudi untuk bersekutu, bertumbuh dalam iman,
+                dan melayani bersama.
               </p>
             </div>
           </ScrollReveal>
@@ -78,8 +76,8 @@ export default function KegiatanPage() {
                   </h3>
 
                   <p className="mt-4 text-justify text-sm leading-7 text-[#6F6860] sm:text-base">
-                    Persekutuan rutin untuk mendalami firman Tuhan,
-                    berdiskusi, dan bertumbuh bersama dalam iman.
+                    Persekutuan rutin untuk mendalami firman Tuhan, berdiskusi,
+                    dan bertumbuh bersama dalam iman.
                   </p>
 
                   <div className="mt-7 space-y-4 text-sm text-[#6F6860]">
@@ -137,9 +135,9 @@ export default function KegiatanPage() {
                   </h3>
 
                   <p className="mt-4 text-justify text-sm leading-7 text-[#6F6860] sm:text-base">
-                    Perayaan Natal bersama sebagai momen untuk merayakan
-                    kasih Kristus dan mempererat persaudaraan antar
-                    pemuda-pemudi se-Klasis Pugung Raharjo.
+                    Perayaan Natal bersama sebagai momen untuk merayakan kasih
+                    Kristus dan mempererat persaudaraan antar pemuda-pemudi
+                    se-Klasis Pugung Raharjo.
                   </p>
 
                   <div className="mt-7 space-y-4 text-sm text-[#6F6860]">
@@ -186,9 +184,8 @@ export default function KegiatanPage() {
               </h2>
 
               <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-white/75 sm:text-base">
-                Ikuti berbagai kegiatan Youth GKSBS Gunung Pasir Jaya
-                dan mari berjalan bersama dalam iman, pelayanan,
-                dan persaudaraan.
+                Ikuti berbagai kegiatan Youth GKSBS Gunung Pasir Jaya dan mari
+                berjalan bersama dalam iman, pelayanan, dan persaudaraan.
               </p>
             </div>
           </ScrollReveal>
