@@ -12,7 +12,7 @@ export default function HomePage() {
       {/* =====================================================
           HERO - FULLSCREEN VIDEO
       ====================================================== */}
-      <section className="relative flex min-h-[100svh] w-full items-center justify-center overflow-hidden bg-black px-6 text-center text-white">
+      <section className="relative flex min-h-[65svh] w-full items-center justify-center overflow-hidden bg-black px-6 text-center text-white md:min-h-[100svh]">
 
         {/* Background Video */}
         <video
@@ -21,7 +21,7 @@ export default function HomePage() {
           muted
           playsInline
           preload="auto"
-          className="absolute inset-0 h-full w-full bg-black object-cover object-center"
+          className="absolute inset-0 h-full w-full bg-black object-cover object-[50%_center] md:object-center"
         >
           <source
             src="https://cdn.jsdelivr.net/gh/prasetyarifki47-ctrl/YOUTH-GKSBS-GPJ@main/public/videos/hero.mp4"
