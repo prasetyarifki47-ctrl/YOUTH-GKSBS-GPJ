@@ -12,7 +12,7 @@ export default function HomePage() {
       {/* =====================================================
           HERO - FULLSCREEN VIDEO
       ====================================================== */}
-      <section className="relative flex min-h-[65svh] w-full items-center justify-center overflow-hidden bg-black px-6 text-center text-white md:min-h-[100svh]">
+      <section className="relative flex min-h-[55svh] w-full items-center justify-center overflow-hidden bg-black px-6 text-center text-white md:min-h-[100svh]">
 
         {/* Background Video */}
         <video
@@ -30,42 +30,75 @@ export default function HomePage() {
         </video>
 
         {/* Overlay Gelap + Gradasi Atas untuk Navbar */}
-        <div className="pointer-events-none absolute inset-0 bg-black/65" />
+        <div className="pointer-events-none absolute inset-0 bg-black/50 md:bg-black/65" />
         <div className="pointer-events-none absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black/70 to-transparent" />
 
-        {/* Teks di Tengah */}
+        {/* Teks di Tengah Video */}
         <div className="relative z-10 mx-auto max-w-4xl pt-16">
-          <p className="mb-4 text-xs font-medium uppercase tracking-[0.35em] text-white/80 sm:text-sm">
+          <p className="mb-3 text-xs font-medium uppercase tracking-[0.35em] text-white/85 sm:text-sm md:mb-4">
             Youth GKSBS Gunung Pasir Jaya
           </p>
 
-          <h1 className="font-heading text-5xl leading-tight tracking-tight sm:text-7xl lg:text-8xl">
-            WE GROW{" "}
-            <span className="italic text-[#E7DED6]">IN CHRIST.</span>
+          <h1 className="font-heading text-4xl leading-tight tracking-tight sm:text-6xl lg:text-8xl">
+            WE GROW
+            <br />
+            <span className="whitespace-nowrap italic text-[#E7DED6]">
+              IN CHRIST.
+            </span>
           </h1>
 
-          <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-white/85 sm:text-base">
-            “Jangan seorang pun menganggap engkau rendah karena engkau muda.
-            Jadilah teladan bagi orang-orang percaya.” — 1 Timotius 4:12
-          </p>
+          {/* Ayat & Tombol - HANYA TAMPIL DI DESKTOP (di atas video) */}
+          <div className="hidden md:block">
+            <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-white/85">
+              “Jangan seorang pun menganggap engkau rendah karena engkau muda.
+              Jadilah teladan bagi orang-orang percaya.” — 1 Timotius 4:12
+            </p>
 
-          <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <Link
-              href="/profil"
-              className="inline-flex w-full items-center justify-center rounded-lg bg-white px-7 py-3.5 text-sm font-medium text-[#4A3426] transition hover:bg-[#F7F3EC] sm:w-auto"
-            >
-              Pelajari Lebih Lanjut
-            </Link>
+            <div className="mt-9 flex items-center justify-center gap-3">
+              <Link
+                href="/profil"
+                className="inline-flex items-center justify-center rounded-lg bg-white px-7 py-3.5 text-sm font-medium text-[#4A3426] transition hover:bg-[#F7F3EC]"
+              >
+                Pelajari Lebih Lanjut
+              </Link>
 
-            <Link
-              href="/kegiatan"
-              className="inline-flex w-full items-center justify-center rounded-lg border border-white/60 px-7 py-3.5 text-sm font-medium text-white backdrop-blur-sm transition hover:bg-white/15 sm:w-auto"
-            >
-              Lihat Kegiatan
-            </Link>
+              <Link
+                href="/kegiatan"
+                className="inline-flex items-center justify-center rounded-lg border border-white/60 px-7 py-3.5 text-sm font-medium text-white backdrop-blur-sm transition hover:bg-white/15"
+              >
+                Lihat Kegiatan
+              </Link>
+            </div>
           </div>
         </div>
 
+      </section>
+
+      {/* =====================================================
+          AYAT & TOMBOL - HANYA TAMPIL DI MOBILE (di bawah video)
+      ====================================================== */}
+      <section className="bg-[#F7F3EC] px-6 py-10 text-center md:hidden">
+        <p className="mx-auto max-w-md text-sm leading-7 text-[#6F6860]">
+          “Jangan seorang pun menganggap engkau rendah karena engkau muda.
+          Jadilah teladan bagi orang-orang percaya.” —{" "}
+          <span className="font-medium text-[#4A3426]">1 Timotius 4:12</span>
+        </p>
+
+        <div className="mt-6 flex flex-col gap-3">
+          <Link
+            href="/profil"
+            className="inline-flex w-full items-center justify-center rounded-lg bg-[#4A3426] px-7 py-3.5 text-sm font-medium text-white transition hover:bg-[#6F503B]"
+          >
+            Pelajari Lebih Lanjut
+          </Link>
+
+          <Link
+            href="/kegiatan"
+            className="inline-flex w-full items-center justify-center rounded-lg border border-[#4A3426]/40 px-7 py-3.5 text-sm font-medium text-[#4A3426] transition hover:bg-[#4A3426]/5"
+          >
+            Lihat Kegiatan
+          </Link>
+        </div>
       </section>
 
 
