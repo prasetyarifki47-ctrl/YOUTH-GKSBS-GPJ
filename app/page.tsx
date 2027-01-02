@@ -20,8 +20,7 @@ export default function HomePage() {
           loop
           muted
           playsInline
-          poster="/images/cover.jpeg"
-          className="absolute inset-0 h-full w-full object-cover"
+         className="absolute inset-0 h-full w-full object-cover bg-black"
         >
           <source
             src="https://cdn.jsdelivr.net/gh/prasetyarifki47-ctrl/YOUTH-GKSBS-GPJ@main/public/videos/hero.mp4"

@@ -79,7 +79,7 @@ export default function Footer() {
                 href="/profil"
                 className="transition duration-300 hover:text-white"
               >
-                profil Kami
+                Profil Kami
               </Link>
 
               <Link
@@ -224,7 +224,7 @@ export default function Footer() {
             </p>
 
             <p className="text-xs text-[#C8BEB6]">
-              © 2027 Youth GKSBS Gunung Pasir Jaya.
+              © {new Date().getFullYear()} Youth GKSBS Gunung Pasir Jaya.
               All rights reserved.
             </p>
 
