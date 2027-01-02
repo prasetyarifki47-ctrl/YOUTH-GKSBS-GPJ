@@ -224,7 +224,7 @@ export default function Footer() {
             </p>
 
             <p className="text-xs text-[#C8BEB6]">
-              © 2026 Youth GKSBS Gunung Pasir Jaya.
+              © 2027 Youth GKSBS Gunung Pasir Jaya.
               All rights reserved.
             </p>
 
