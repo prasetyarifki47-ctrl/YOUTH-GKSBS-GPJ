@@ -10,97 +10,67 @@ export default function HomePage() {
     <main className="min-h-screen bg-[#F7F3EC] text-[#2E2A26]">
 
       {/* =====================================================
-          HERO
+          HERO - FULLSCREEN VIDEO
       ====================================================== */}
-      <section className="relative overflow-hidden px-6 pb-24 pt-36 sm:px-10 lg:px-12 xl:px-16">
-        <div className="mx-auto max-w-[1560px]">
+      <section className="relative flex min-h-screen items-center justify-center overflow-hidden bg-black px-6 text-center text-white">
 
-          <div className="grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr] xl:gap-24">
+        {/* Background Video */}
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          poster="/images/cover.jpeg"
+          className="absolute inset-0 h-full w-full object-cover"
+        >
+          <source
+            src="https://cdn.jsdelivr.net/gh/prasetyarifki47-ctrl/YOUTH-GKSBS-GPJ@main/public/videos/hero.mp4"
+            type="video/mp4"
+          />
+        </video>
 
-            {/* TEXT */}
-            <div className="max-w-2xl">
+        {/* Overlay Gelap + Gradasi Atas untuk Navbar */}
+        <div className="absolute inset-0 bg-black/65" />
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black/70 to-transparent" />
 
-              <div className="mb-6 flex items-center gap-3 animate-hero-label">
+        {/* Teks di Tengah */}
+        <div className="relative z-10 mx-auto max-w-4xl pt-16">
+          <p className="mb-4 text-xs font-medium uppercase tracking-[0.35em] text-white/80 sm:text-sm">
+            Youth GKSBS Gunung Pasir Jaya
+          </p>
 
-                <div className="h-px w-10 bg-[#8B7355]" />
+          <h1 className="font-heading text-5xl leading-tight tracking-tight sm:text-7xl lg:text-8xl">
+            WE GROW{" "}
+            <span className="italic text-[#E7DED6]">IN CHRIST.</span>
+          </h1>
 
-                <p className="text-xs font-medium uppercase tracking-[0.3em] text-[#8B7355] sm:text-sm">
-                  COME AND JOIN US!
-                </p>
+          <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-white/85 sm:text-base">
+            “Jangan seorang pun menganggap engkau rendah karena engkau muda.
+            Jadilah teladan bagi orang-orang percaya.” — 1 Timotius 4:12
+          </p>
 
-              </div>
+          <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <Link
+              href="/profil"
+              className="inline-flex items-center justify-center rounded-lg bg-white px-7 py-3.5 text-sm font-medium text-[#4A3426] transition hover:bg-[#F7F3EC]"
+            >
+              Pelajari Lebih Lanjut
+            </Link>
 
-
-              <h1 className="font-heading text-5xl leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl animate-hero-title">
-                WE GROW
-                <br />
-
-                <span className="italic text-[#8B7355]">
-                  IN CHRIST.
-                </span>
-              </h1>
-
-
-              <div className="mt-7 max-w-xl border-l-2 border-[#BFA98D] pl-5 animate-hero-verse">
-
-                <p className="font-heading text-xl italic leading-8 text-[#6F6860] sm:text-2xl">
-                  “Jangan seorang pun menganggap engkau rendah karena
-                  engkau muda. Jadilah teladan bagi orang-orang percaya.”
-                </p>
-
-                <p className="mt-3 text-xs font-medium uppercase tracking-[0.2em] text-[#8B7355]">
-                  1 Timotius 4:12
-                </p>
-
-              </div>
-
-
-              <div className="mt-9 flex flex-col gap-3 sm:flex-row animate-hero-buttons">
-
-                <Link
-                  href="/profil"
-                  className="inline-flex items-center justify-center rounded-lg bg-[#4A3426] px-6 py-3.5 text-sm font-medium text-white shadow-sm transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-[#654734] hover:shadow-md"
-                >
-                  Pelajari Lebih Lanjut
-                </Link>
-
-                <Link
-                  href="/kegiatan"
-                  className="inline-flex items-center justify-center rounded-lg border border-[#BFA98D] px-6 py-3.5 text-sm font-medium text-[#6F503B] transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-white hover:shadow-sm"
-                >
-                  Lihat Kegiatan
-                </Link>
-
-              </div>
-
-            </div>
-
-
-            {/* IMAGE */}
-            <div className="relative animate-hero-image">
-
-              <div className="group relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-[2rem] bg-[#E6DED3] shadow-[0_18px_45px_rgba(74,52,38,0.12)] transition-shadow duration-500 hover:shadow-[0_22px_55px_rgba(74,52,38,0.18)]">
-
-                <Image
-                  src="/images/cover.jpeg"
-                  alt="Pemuda GKSBS Gunung Pasir Jaya"
-                  fill
-                  priority
-                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]"
-                />
-
-              </div>
-
-            </div>
-
+            <Link
+              href="/kegiatan"
+              className="inline-flex items-center justify-center rounded-lg border border-white/60 px-7 py-3.5 text-sm font-medium text-white backdrop-blur-sm transition hover:bg-white/15"
+            >
+              Lihat Kegiatan
+            </Link>
           </div>
-
         </div>
+
       </section>
 
 
       {/* =====================================================
-          SEKILAS profil KAMI
+          SEKILAS PROFIL KAMI
       ====================================================== */}
       <section className="bg-white px-6 py-24 sm:px-10 lg:px-12 xl:px-16">
         <div className="mx-auto max-w-[1560px]">
@@ -117,7 +87,7 @@ export default function HomePage() {
                   <div className="h-px w-10 bg-[#BFA98D]" />
 
                   <p className="text-sm font-medium uppercase tracking-[0.3em] text-[#8B7355]">
-                    profil Kami
+                    Profil Kami
                   </p>
 
                 </div>
