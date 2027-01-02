@@ -7,12 +7,12 @@ import ScrollReveal from "@/components/scroll-reveal";
 
 export default function HomePage() {
   return (
-    <main className="min-h-screen bg-[#F7F3EC] text-[#2E2A26]">
+    <main className="min-h-screen overflow-x-hidden bg-[#F7F3EC] text-[#2E2A26]">
 
       {/* =====================================================
           HERO - FULLSCREEN VIDEO
       ====================================================== */}
-      <section className="relative flex min-h-screen items-center justify-center overflow-hidden bg-black px-6 text-center text-white">
+      <section className="relative flex min-h-[100svh] w-full items-center justify-center overflow-hidden bg-black px-6 text-center text-white">
 
         {/* Background Video */}
         <video
@@ -20,7 +20,8 @@ export default function HomePage() {
           loop
           muted
           playsInline
-         className="absolute inset-0 h-full w-full object-cover bg-black"
+          preload="auto"
+          className="absolute inset-0 h-full w-full bg-black object-cover object-center"
         >
           <source
             src="https://cdn.jsdelivr.net/gh/prasetyarifki47-ctrl/YOUTH-GKSBS-GPJ@main/public/videos/hero.mp4"
@@ -29,7 +30,7 @@ export default function HomePage() {
         </video>
 
         {/* Overlay Gelap + Gradasi Atas untuk Navbar */}
-        <div className="absolute inset-0 bg-black/65" />
+        <div className="pointer-events-none absolute inset-0 bg-black/65" />
         <div className="pointer-events-none absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black/70 to-transparent" />
 
         {/* Teks di Tengah */}
@@ -51,14 +52,14 @@ export default function HomePage() {
           <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Link
               href="/profil"
-              className="inline-flex items-center justify-center rounded-lg bg-white px-7 py-3.5 text-sm font-medium text-[#4A3426] transition hover:bg-[#F7F3EC]"
+              className="inline-flex w-full items-center justify-center rounded-lg bg-white px-7 py-3.5 text-sm font-medium text-[#4A3426] transition hover:bg-[#F7F3EC] sm:w-auto"
             >
               Pelajari Lebih Lanjut
             </Link>
 
             <Link
               href="/kegiatan"
-              className="inline-flex items-center justify-center rounded-lg border border-white/60 px-7 py-3.5 text-sm font-medium text-white backdrop-blur-sm transition hover:bg-white/15"
+              className="inline-flex w-full items-center justify-center rounded-lg border border-white/60 px-7 py-3.5 text-sm font-medium text-white backdrop-blur-sm transition hover:bg-white/15 sm:w-auto"
             >
               Lihat Kegiatan
             </Link>
